@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <ul>
+                <div class="sidemenu">
+                    <div class="logobox">
+                        <li>
+                            <img src="src/logo.svg" alt="Spotify Logo" class="logo invert"
+                                style="width: 34px; height: 34px;">
+                        </li>
+                    </div>
+                    <div class="search">
+                        <li>
+                            <div class="home">
+                                <img style="width: 25px; height: 25px;" src="src/home.svg" alt="home"
+                                    class="homeicon invert">
+                            </div>
+                    </div>
+                    <div class="search_box">
+                        <span class="search_icon"><img style="width: 25px; height: 25px;" src="src/search.svg"
+                                alt="Search Icon" class="searchicon invert"></span>
+                        <input type="text" placeholder="What do you want to play?">
+                        <span class="verticle_line"></span>
+                        <span class="browse"><img src="src/browse.svg" alt="Browse" class="browseicon invert"
+                                style="width: 25px; height: 25px;"></span>
+                    </div>
+                    </li>
+                </div>
+                </div>
+                <div class="menu_section">
+                    <div class="menus">
+                        <li><a href="Premium.html">Premium</a></li>
+                        <li><a href="Support.html">Support</a></li>
+                        <li><a href="Download.html">Download</a></li>
+                    </div>
+                    <span class="verticleline">
+                        <div class="verticle_line"></div>
+                    </span>
+                    <span class="signup"><a style="font-size: 0.9rem;" href="Signup.html">Sign up</a></span>
+                    <span class="login"><a style="font-size: 0.9rem;color:black;font-weight: 700;" href="Login.html">Log
+                            in</a></span>
+                </div>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main Content -->
+    <div class="main">
+        <!-- Left Box -->
+        <div class="left_box">
+            <div class="headingleft">
+                <h2 class="your_library">Your Library</h2>
+                <span class="plusicon"><img src="src/plus.svg" alt="plus" style="width: 15px; height: 15px;"></span>
+            </div>
+            <div class="createplaylist">
+                <h2 class="create_playlist">Create your first playlist</h2>
+                <p class="playlistinfo">It's easy, we'll help you.</p>
+                <div class="createlist"><button class="create_playlist_button">Create Playlist</button></div>
+            </div>
+            <div class="prodcastsection">
+                <h2 class="create_playlist">Lets find some podcast to follow</h2>
+                <p class="playlistinfo">We'll keep you updated on new episodes</p>
+                <div class="createlist"><button class="create_playlist_button">Browse podcasts</button></div>
+            </div>
+            <div class="leftfooter">
+                <div class="footerlinks">
+                    <ul>
+                        <li><a href="https://www.spotify.com/pk-en/legal/">Legal</a></li>
+                        <li><a href="https://www.spotify.com/pk-en/safetyandprivacy/">Safety and Privacy</a></li>
+                        <li><a href="https://www.spotify.com/pk-en/legal/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="https://www.spotify.com/pk-en/legal/cookies-policy/">Cookies</a></li>
+                        <li><a href="https://www.spotify.com/pk-en/legal/privacy-policy/#s3">About Ads</a></li>
+                        <li><a href="https://www.spotify.com/pk-en/accessiblity/">Accessiblity</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- Right Scroll -->
+        <div class="rightscroll">
+            <!-- Play Bar -->
+            <div class="playbar">
+
+
+                <audio src="" class="audioplayer"></audio>
+                <div class="songinfo">
+                    <img src="src/music.svg" style="width:50px;height: 50px; " alt="" class="songpic">
+                    <div class="playerbar_songinfo">
+                        <h3 style="font-size: 14px; color: #ffff; font-weight: 600;"></h3>
+                        <p style="font-size: 10px;color: #b1b1b1; font-weight: 500; margin-top: 3px;"></p>
+                    </div>
+                </div>
+
+
+                <div class="middle">
+                    <div class="playicons">
+                        <img style="width: 20px; cursor:pointer" src="src/shuffle.svg" alt="" class="shuffle">
+                        <img style="width: 28px; cursor:pointer" src="src/playprev.svg" alt="" class="audioprev ">
+                        <img style="width: 32px; cursor:pointer" src="src/audioplay.svg" alt="" class="audioplay">
+                        <img style="width: 28px; cursor:pointer" src="src/playnext.svg" alt="" class="audionext">
+                    </div>
+                    <div class="player">
+                        <span class="progessedtime"
+                            style="font-size: 0.7rem;color:#b1b1b1;padding: 2px 10px; width:40px;">00:00</span>
+                        <input type="range" id="progressBar" value="0" max="100" >
+                        <span class="totaltime" style="font-size: 0.7rem; color:#b1b1b1;padding: 2px 10px;width:40px;">00:00</span>
+
+                    </div>
+                </div>
+
+
+                <div class="player-right">
+                    <svg class="device-icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor" d="M3 4h18v12H3zM0 0h24v2H0zM8 20h8v2H8z" />
+                    </svg>
+                    <img src="src/fullvol.svg" style="width: 24px; height: 24px; padding-inline: 5px; cursor:pointer;" alt="" id="volumeicon">
+                    <input type="range" id="volume" min="0" max="100" step="0.01" value="1">
+                </div>
+
+
+            </div>
+            <!-- Right box -->
+            <div class="right_box">
+                <!-- Trending -->
+                <div class="trending">
+                    <div class="trending_heading_section">
+                        <h1 class="trendingheading" style="font-size: 1.5rem;">Trending Now</h1>
+                        <span class="showmore"
+                            style="color: #b1b1b1;font-size: 0.9rem;font-weight: 600;cursor: pointer; ">Show more</span>
+                    </div>
+                    <div class="trendinglist">
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Saiyaara" data-artist="Tanishk Bagchi,Faheem Abduallah,Arsalan Nizami.."
+                                data-src="songs/saiyara.mp3" data-cover="src/saiyara.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/saiyara.jpeg" alt="song">
+                                <h2>Saiyaara</h2>
+                                <p>Tanishk Bagchi,Faheem Abduallah,Arsalan Nizami..</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Sirra" data-artist="Guru Randhawa, Kiran Bajwa, Rony Ajnali"
+                                data-src="songs/Sirra.mp3" data-cover="src/prejudice.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/prejudice.jpeg" alt="song">
+                                <h2>Sirra</h2>
+                                <p>Guru Randhawa, Kiran Bajwa, Rony Ajnali</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Tum Ho Toh" data-artist="Vishal Mishra, Hansika Pareek, Raj Shekhar"
+                                data-src="songs/tum ho toh.mp3" data-cover="src/ab67616d00001e02d998c880f085f08c7ddeeafc.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/ab67616d00001e02d998c880f085f08c7ddeeafc.jpeg" alt="song">
+                                <h2>Tum Ho Toh</h2>
+                                <p>Vishal Mishra, Hansika Pareek, Raj Shekhar</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Dhun" data-artist="Mithoon, Arijit Singh"
+                                data-src="songs/dhun.mp3" data-cover="src/ab67616d00001e02781faf59a3cb980fe3b493f8.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/ab67616d00001e02781faf59a3cb980fe3b493f8.jpeg" alt="song">
+                                <h2>Dhun</h2>
+                                <p>Mithoon, Arijit Singh</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Butter" data-artist="BTS"
+                                data-src="songs/bts.mp3" data-cover="src/butter.jpg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/butter.jpg" alt="song">
+                                <h2>Butter</h2>
+                                <p>BTS</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Sahiba" data-artist="Aditya Rikhari"
+                                data-src="songs/sahiba.mp3" data-cover="src/ab67616d00001e020a47bbe7141fdfe0eb2cdba7.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/ab67616d00001e020a47bbe7141fdfe0eb2cdba7.jpeg" alt="song">
+                                <h2>Sahiba</h2>
+                                <p>Aditya Rikhari</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Popular Artists -->
+                <div class="trending">
+                    <div class="trending_heading_section">
+                        <h1 class="trendingheading" style="font-size: 1.5rem;">Popular Artists</h1>
+                        <span class="showmore"
+                            style="color: #b1b1b1;font-size: 0.9rem;font-weight: 600;cursor: pointer; ">Show more</span>
+                    </div>
+                    <div class="trendinglist">
+                        <div class="card_conatiner">
+                            <div class="card2">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/pritam.jpeg" alt="song">
+                                <h2>Pritam</h2>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card2">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/atif.jpeg" alt="song">
+                                <h2>Atif Aslam</h2>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card2">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/subh.jpeg" alt="song">
+                                <h2>Shubh</h2>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card2">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/baayan.jpeg" alt="song">
+                                <h2>Bayaan</h2>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card2">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/karan aujla.jpeg" alt="song">
+                                <h2>Karan Aujla</h2>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card2">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/shekhar.jpeg" alt="song">
+                                <h2>Vishal-Shekhar</h2>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Popular Albums -->
+                <div class="trending">
+                    <div class="trending_heading_section">
+                        <h1 class="trendingheading" style="font-size: 1.5rem;">Popular Albums and singles</h1>
+                        <span class="showmore"
+                            style="color: #b1b1b1;font-size: 0.9rem;font-weight: 600;cursor: pointer; ">Show more</span>
+                    </div>
+                    <div class="trendinglist">
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Pal Pal" data-artist="Afusic, AliSoomroMusic"
+                                data-src="songs/Pal pal.mp3" data-cover="src/palpal.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/palpal.jpeg" alt="song">
+                                <h2>Pal Pal</h2>
+                                <p>Afusic, AliSoomroMusic</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Jhool" data-artist="Maanu, Annural Khalid"
+                                data-src="songs/jhool.mp3" data-cover="src/jhol.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/jhol.jpeg" alt="song">
+                                <h2>Jhool</h2>
+                                <p>Maanu, Annural Khalid</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="OK STFU" data-artist="AP Dhillon"
+                                data-src="songs/ok stfu.mp3" data-cover="src/okaystfu.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/okaystfu.jpeg" alt="song">
+                                <h2>OK STFU</h2>
+                                <p>AP Dhillon</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Safar" data-artist="Baayan"
+                                data-src="songs/bayyan.mp3" data-cover="src/safar.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/safar.jpeg" alt="song">
+                                <h2>Safar</h2>
+                                <p>Baayan</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Pal Pal (with Talwiinder)" data-artist="Afusic, Talwiinder"
+                                data-src="songs/pal pal with talwinder.mp3" data-cover="src/palpalwithtalwindar.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/palpalwithtalwindar.jpeg" alt="song">
+                                <h2>Pal Pal (with Talwiinder)</h2>
+                                <p>Afusic, Talwiinder</p>
+                            </div>
+                        </div>
+
+                        <div class="card_conatiner">
+                            <div class="card" data-title="Afsoos" data-artist="Anuv Jain, AP Dhillon"
+                                data-src="songs/afsoos.mp3" data-cover="src/afsoos.jpeg">
+                                <div class="play">
+                                    <svg class="playicon" width="200" height="200" viewBox="0 0 200 200"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="100" cy="100" r="100" fill="#1DB954" />
+                                        <polygon points="80,65 80,135 140,100" fill="black" />
+                                    </svg>
+                                </div>
+                                <img src="src/afsoos.jpeg" alt="song">
+                                <h2>Afsoos</h2>
+                                <p>Anuv Jain, AP Dhillon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
